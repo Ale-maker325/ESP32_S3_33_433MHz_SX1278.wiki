@@ -37,7 +37,7 @@ Meshtastic использует [PlatformIO](https://platformio.org/) — кро
    - variant.h
    - platformio.ini
 
-Вставьте их в созданную папку **E32_400M33S_S3_ZERO**
+Вставьте их в созданную папку **E32_400M33S_S3_ZERO** ,после этого перезапустить Visual Studio Code
 
 3. Откройте палитру команд:
    - Windows: **Ctrl+Shift+P**
