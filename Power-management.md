@@ -33,6 +33,6 @@
 
 ## 📷 Внешний вид
 
-<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_E400M33S_BOARD/master/image/Screenshot_3.jpg" width="700"/>
+<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/master/FOTO/1755444562436.jpg" width="500"/>
 
 ---
