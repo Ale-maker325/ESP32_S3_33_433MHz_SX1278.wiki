@@ -49,13 +49,5 @@ Meshtastic использует [PlatformIO](https://platformio.org/) — кро
     PlatformIO: Upload
 ---
 
-📌 Важно
-• 	Самодельные платы должны использовать 
-• 	Они считаются Community Supported
-• 	Такие платы не отображаются в Web Flasher или релизах GitHub
-• 	Вы сами отвечаете за их поддержку и тестирование
-
----
-
 🔗 Источники
 https://meshtastic.org/docs/development/firmware/build/
