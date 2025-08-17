@@ -4,6 +4,10 @@
 
 ---
 
+## 📷 Внешний вид
+
+<img src="https://raw.githubusercontent.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/master/FOTO/1755444562436.jpg" width="500"/>
+
 ## 📦 Подготовка среды
 
 Meshtastic использует [PlatformIO](https://platformio.org/) — кроссплатформенную среду разработки для микроконтроллеров.
