@@ -49,5 +49,10 @@ Meshtastic использует [PlatformIO](https://platformio.org/) — кро
     PlatformIO: Upload
 ---
 
+## 📁 Собранная прошивка *.bin
+
+1. Прейдите по [ссылке](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/firmware), чтобы скачать собранную прошивку
+2. Прошейте в программе Flash Download Tool, выбрав ESP32S3, три файла: bootloader.bin, firmware.bin, partitions.bin как показано на [рисунке](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/firmware/Screenshot_4.jpg)
+
 🔗 Источники
 https://meshtastic.org/docs/development/firmware/build/
