@@ -34,7 +34,7 @@ Meshtastic использует [PlatformIO](https://platformio.org/) — кро
 ## 📁 Добавление платы E32_400M33S_S3_ZERO
 
 1.  Создайте каталог для платы в папке **variants** : **E32_400M33S_S3_ZERO**
-2. Скопируйте файлы конфигурации из папки **Meshtastic** https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/
+2. Скопируйте файлы конфигурации из [**папки Meshtastic**](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/)
 
    - pins_arduino.h
    - variant.h
