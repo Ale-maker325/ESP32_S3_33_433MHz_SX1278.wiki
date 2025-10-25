@@ -89,6 +89,6 @@ https://meshtastic.org/docs/development/firmware/build/
 2. Дополнительный I2C
 
      - SDA1 - 17
-     - SCL2 - 18
+     - SCL1 - 18 
 
 3. Остальные настройки осуществляются через [**Meshtastic Web**](https://meshtastic.org/docs/software/web-client/) либо через командную строку на компьютере [**Meshtastic CLI**](https://meshtastic.org/docs/software/python/cli/installation/), либо через приложение на телефоне
