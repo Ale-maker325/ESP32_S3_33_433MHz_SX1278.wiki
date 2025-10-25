@@ -15,22 +15,25 @@ Meshtastic использует [PlatformIO](https://platformio.org/) — кро
 ### Шаги:
 
 1. Установите PlatformIO (через Visual Studio Code или вручную).
+
 2. Клонируйте репозиторий прошивки Meshtastic:
    ```bash
    git clone https://github.com/meshtastic/firmware.git
    cd firmware
    git submodule update --init
+
 3. 	Обновите репозиторий:
     ```bash
     git pull --recurse-submodules
+
 4. 	Откройте папку  в Visual Studio Code.
+
+5. Переключите репозиторий на нужную ветку разработки ПО (например последняя стабильная ветка 2.6.12 beta)
 
 
 ## 📁 Добавление платы E32_400M33S_S3_ZERO
-1. Создайте каталог для платы
 
-  Перейдите в папку **variants** и создайте новый каталог **E32_400M33S_S3_ZERO**
-
+1.  Создайте каталог для платы в папке **variants** : **E32_400M33S_S3_ZERO**
 2. Скопируйте файлы конфигурации из папки **Meshtastic** https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/
 
    - pins_arduino.h
@@ -51,7 +54,7 @@ Meshtastic использует [PlatformIO](https://platformio.org/) — кро
 
 ## 📁 Собранная прошивка *.bin
 
-1. Прейдите по [ссылке](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/firmware), чтобы скачать собранную прошивку
+1. Прейдите по [ссылке](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/firmware/E32_400M33S_beta_version/), чтобы скачать собранную стабильную версию прошивки для платы
 2. Прошейте в программе Flash Download Tool (скачайте с официального сайта), выбрав ESP32S3, и файл: **firmware.factory.bin** как показано на [рисунке](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/firmware/firmware_boot.jpg). Перед загрузкой прошивки не забудьте выполнить **ERASE** , дождитесь его окончания и после прошейте **START** прошивку.
 
 🔗 Источники
@@ -70,6 +73,6 @@ https://meshtastic.org/docs/development/firmware/build/
 | 10                    | 31.8 (1500 mW)          |
 | 12                    | 33 (2000 mW)            |
 
-> В стандартной прошивке Мештастик для региона **UA_433** не поддерживается установка мощности больше 10. Для того, чтобы мощность была более 10, необходимо редактировать прошивку. Если вам нужно **UA_433**, то в собранной [прошивке](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/firmware) в **UA_433** это учтено и можно выбирать больше. Либо если вам не нужно именно **UA_433**, то можно выбрать страну, где можно выбрать настройку мощности больше, например Австралию.
+> В стандартной прошивке Мештастик для региона **UA_433** не поддерживается установка мощности больше 10. Для того, чтобы мощность была более 10, необходимо редактировать прошивку. Если вам нужно **UA_433**, то в собранной [прошивке](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/firmware/E32_400M33S_beta_version/) в **UA_433** это учтено и можно выбирать больше. Либо если вам не нужно именно **UA_433**, то можно выбрать страну, где можно выбрать настройку мощности больше, например Австралию.
 
 ---
