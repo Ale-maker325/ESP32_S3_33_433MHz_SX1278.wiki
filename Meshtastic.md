@@ -54,7 +54,7 @@ Meshtastic использует [PlatformIO](https://platformio.org/) — кро
 
 ## 📁 Собранная прошивка *.bin
 
-1. Прейдите по [ссылке](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/firmware/E32_400M33S_beta_version/), чтобы скачать собранную стабильную версию прошивки для платы
+1. Прейдите по [ссылке](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/firmware/E32_400M33S_2.7.15_beta/), чтобы скачать собранную стабильную версию **2.7.15** прошивки для платы
 2. Переведите плату в режим прошивки при помощи кнопок **BOOT/RESET** Прошейте в программе Flash Download Tool (скачайте с официального сайта), выбрав ESP32S3, и файл: **firmware.factory.bin** как показано на [рисунке](https://github.com/Ale-maker325/ESP32_S3_33_433MHz_SX1278/blob/master/Meshtastic/firmware/firmware_boot.jpg). Перед загрузкой прошивки не забудьте выполнить **ERASE** , дождитесь его окончания и после прошейте прошивку: **START**
 
 🔗 Источники
